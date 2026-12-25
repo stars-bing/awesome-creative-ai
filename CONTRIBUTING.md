@@ -32,26 +32,18 @@ Corrections are welcome. Point to the entry and the source for the change.
 
 ## Template
 
-Use the linked heading for the project name and GitHub URL. Replace the placeholders and keep each bullet to one or two sentences.
+Add one row to the matching category in each README. Link the project name to its GitHub repository. Give a concrete use in the second column and explain the mechanism and its benefit in the third. Link to supporting material where helpful.
 
-标题同时记录项目名称和 GitHub 链接。替换占位内容，每项写一两句话即可。
+在两份 README 的对应分类表格中各添加一行。第一列用项目名链接到 GitHub 仓库，第二列用具体场景说明功能，第三列简述创新机制和实际价值。必要时在相关文字上链接原始资料。
 
 **[README.md](README.md)**
 
 ```markdown
-### [Project name](https://github.com/OWNER/REPO)
-
-- **What it does** — What can a person do with it?
-- **What's clever** — Which design choice makes a difference, and why?
-- **Use case** — Give one concrete example of someone using it.
+| [Project name](https://github.com/OWNER/REPO) | What task can someone do with it? | How does it work, and why does that help? |
 ```
 
 **[README.zh-CN.md](README.zh-CN.md)**
 
 ```markdown
-### [项目名称](https://github.com/OWNER/REPO)
-
-- **功能**：用户可以用它完成什么任务？
-- **创新点**：哪一步设计带来了什么变化？为什么有用？
-- **应用场景**：举一个具体例子，说明谁在什么情况下会用到它。
+| [项目名称](https://github.com/OWNER/REPO) | 用户能用它完成什么具体任务？ | 哪一步设计带来了什么好处？ |
 ```
